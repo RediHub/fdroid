@@ -1,0 +1,138 @@
+{
+  "repo": {
+    "name": {
+      "en-US": "RediScan Official Repo"
+    },
+    "description": {
+      "en-US": "Official releases of RediScan — fast, offline Android document scanner."
+    },
+    "icon": {
+      "en-US": {
+        "name": "/icons/repo_icon.png",
+        "sha256": "9301bdd54a3d1f01f6b9991bfe9934b4180a01a115b70cd0f2619a3e7d88ec22",
+        "size": 3852
+      }
+    },
+    "address": "https://fdroid.redisense.com/repo",
+    "timestamp": 1798592823000,
+    "categories": {
+      "Graphics": {
+        "name": {
+          "en-US": "Graphics"
+        }
+      },
+      "Office": {
+        "name": {
+          "en-US": "Office"
+        }
+      }
+    }
+  },
+  "packages": {
+    "com.redisense.rediscan": {
+      "metadata": {
+        "added": 1798590616000,
+        "categories": [
+          "Office",
+          "Graphics"
+        ],
+        "changelog": "https://github.com/RediHub/RediScan/releases",
+        "issueTracker": "https://github.com/RediHub/RediScan/issues",
+        "lastUpdated": 1798590616000,
+        "license": "PolyForm-Shield-1.0.0",
+        "sourceCode": "https://github.com/RediHub/RediScan",
+        "webSite": "https://redisense.com",
+        "authorName": "RediSense",
+        "name": {
+          "en-US": "RediScan"
+        },
+        "summary": {
+          "en-US": "Fast, offline Android document scanner with GPU edge detection"
+        },
+        "description": {
+          "en-US": "RediScan is a fast, offline document scanner for Android with no ads,\nno subscriptions, no watermarks, and no account required.\n\nFeatures:\n* Real-time on-device GPU document edge detection and perspective correction\n* Four-point and freeform mask cropping\n* Clean Document, Grayscale, Black & White, and Original filters\n* Multi-page PDF export with embedded on-device OCR text layer\n* Built-in signature placement and management\n* Optional sync to your own Google Drive or Nextcloud\n* Optimized for phones and foldables\n* App-owned scoped storage — no All Files Access required\n\nNote: App source code is available under PolyForm Shield 1.0.0.\nTrained on-device ML model weights are proprietary (see NOTICE.md)."
+        },
+        "icon": {
+          "en-US": {
+            "name": "/com.redisense.rediscan/en-US/icon_vUg9jaG-fb0F_ppzkmsUBj8ZTuYcMG3AZFVdZzLyx2Q=.png",
+            "sha256": "bd483d8da1be7dbd05fe9a73926b14063f194ee61c306dc064555d6732f2c764",
+            "size": 3244
+          }
+        },
+        "preferredSigner": "fd36e2729c026c3a66e6b06d7ebaa6d1d5fac39f520068ee510e865f573af6bc"
+      },
+      "versions": {
+        "239ffd3af08a0d88aba7e05953ec36d4dc5e8b6f85341d73d7e2905c9b430615": {
+          "added": 1798590616000,
+          "file": {
+            "name": "/RediScan-V5.3-R240.apk",
+            "sha256": "239ffd3af08a0d88aba7e05953ec36d4dc5e8b6f85341d73d7e2905c9b430615",
+            "size": 81763140
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a"
+            ],
+            "versionName": "V5.3-R240",
+            "versionCode": 240,
+            "features": [
+              {
+                "name": "android.hardware.camera.any"
+              }
+            ],
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 37
+            },
+            "signer": {
+              "sha256": [
+                "fd36e2729c026c3a66e6b06d7ebaa6d1d5fac39f520068ee510e865f573af6bc"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.VIBRATE"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_DATA_SYNC"
+              },
+              {
+                "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION"
+              },
+              {
+                "name": "android.permission.CAMERA"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "com.redisense.rediscan.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

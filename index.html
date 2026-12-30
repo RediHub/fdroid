@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>RediScan F-Droid Repository</title>
+  <style>
+    :root { color-scheme: dark; }
+    body {
+      margin: 0; font-family: system-ui, -apple-system, sans-serif;
+      background: #0a0b0d; color: #f1f2f3;
+      display: grid; place-items: center; min-height: 100vh; padding: 24px;
+    }
+    main {
+      max-width: 520px; width: 100%; background: #141518;
+      border: 1px solid #262930; border-radius: 16px; padding: 28px;
+      text-align: center;
+    }
+    img.icon { width: 64px; height: 64px; border-radius: 14px; }
+    img.qr { width: 200px; height: 200px; background: #fff; padding: 10px; border-radius: 12px; margin: 16px 0; }
+    h1 { font-size: 1.4rem; margin: 12px 0 6px; }
+    p { color: #b4b8c0; line-height: 1.5; font-size: 0.95rem; }
+    a.btn {
+      display: inline-block; margin-top: 8px; padding: 11px 20px;
+      background: #22cde5; color: #0a0b0d; font-weight: 600;
+      text-decoration: none; border-radius: 10px;
+    }
+    code {
+      display: block; margin-top: 14px; padding: 10px 12px;
+      background: #0a0b0d; border-radius: 8px; font-size: 0.78rem;
+      word-break: break-all; color: #d6dae0;
+    }
+    .links { margin-top: 18px; font-size: 0.85rem; }
+    .links a { color: #22cde5; text-decoration: none; margin: 0 8px; }
+  </style>
+</head>
+<body>
+  <main>
+    <img class="icon" src="repo/icons/icon.png" alt="RediScan" />
+    <h1>RediScan F-Droid Repository</h1>
+    <p>Add this repository in F-Droid, Droid-ify, or Neo Store to install and automatically update RediScan.</p>
+    <img class="qr" src="repo/index.png" alt="F-Droid Repo QR Code" />
+    <div>
+      <a class="btn" href="fdroidrepos://fdroid.redisense.com/repo?fingerprint=006D05525E354CC86B1ED7AD1A1A338F2F5982460E60823499AD214E65619D21">Add to F-Droid</a>
+    </div>
+    <code>https://fdroid.redisense.com/repo?fingerprint=006D05525E354CC86B1ED7AD1A1A338F2F5982460E60823499AD214E65619D21</code>
+    <div class="links">
+      <a href="https://github.com/RediHub/RediScan/releases">Releases</a>
+      <a href="https://github.com/RediHub/RediScan">Source</a>
+    </div>
+  </main>
+</body>
+</html>

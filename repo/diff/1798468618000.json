@@ -1,0 +1,86 @@
+{
+  "repo": {
+    "timestamp": 1798592823000
+  },
+  "packages": {
+    "com.redisense.rediscan": {
+      "metadata": {
+        "added": 1798590616000,
+        "lastUpdated": 1798590616000
+      },
+      "versions": {
+        "b9364d591bb922fa9c26740d7c7dcf125af01b3729007f12e8f3e374c96dded7": null,
+        "239ffd3af08a0d88aba7e05953ec36d4dc5e8b6f85341d73d7e2905c9b430615": {
+          "added": 1798590616000,
+          "file": {
+            "name": "/RediScan-V5.3-R240.apk",
+            "sha256": "239ffd3af08a0d88aba7e05953ec36d4dc5e8b6f85341d73d7e2905c9b430615",
+            "size": 81763140
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a"
+            ],
+            "versionName": "V5.3-R240",
+            "versionCode": 240,
+            "features": [
+              {
+                "name": "android.hardware.camera.any"
+              }
+            ],
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 37
+            },
+            "signer": {
+              "sha256": [
+                "fd36e2729c026c3a66e6b06d7ebaa6d1d5fac39f520068ee510e865f573af6bc"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.VIBRATE"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_DATA_SYNC"
+              },
+              {
+                "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION"
+              },
+              {
+                "name": "android.permission.CAMERA"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "com.redisense.rediscan.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

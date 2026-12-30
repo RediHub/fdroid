@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<fdroid>
+	<repo icon="repo_icon.png" name="RediScan Official Repo" pubkey="308204f7308202dfa00302010202081d78138f3404ebc3300d06092a864886f70d01010b050030293110300e060355040b1307462d44726f6964311530130603550403130c63616368796f732d474636333020170d3236313232373035343133375a180f32303534303531343035343133375a30293110300e060355040b1307462d44726f6964311530130603550403130c63616368796f732d4746363330820222300d06092a864886f70d01010105000382020f003082020a0282020100aad849499fa24926e61407984b6762fbd7792bebee05ba6217170d576da009ef66ddc41bf1831d9a597711ebdb98ead3544ea554c032d75672c7218cc249915bef71665e41a95cf804f8bdcc5bc283b0ecb507ea2faf8b94fd89e3a890fdd30396569a83a7f3e21c207e37ea39eddb9126eceb5075a0ddd37cd28bcd06747ba4c1b07728af230129e5275386d1956589963193cbb3c3ac5adb3c4e2087542485d2dc7263710a249e65fc871d9e4e803a953c70ea6a01ca7e33cd853472696d050406ea66c23d5457f4c8fc16f221f0dc63e1372deace34781d90223fb4138617d09b08143a54213c51c0f22f18b0fe5250a9cf678cddea05355cb4843df8fc9cc6a6a1dcefc15e771f351d81d1d8173928396d893dc4ec42429a66f873145bde2517842ce5c332d1d16813a2f2c5206c090c88b2812998bdc1ae69dce7f6cad6deda37b2325d5eb252a238bcec1e30ae1a6ef0cff1f00255f085e5128cbb6c9da0068c3a966c289c91ee74bcf7a3d7e992ab783d8a3f09143871b5f40e0760323d83f18582daa151248394200ab414180ce4b99ff274a8efeaa220dc56bf947557945c972a59233633980ab5f9b93a9a41624da84bf8c4f9599d98e54b948493306cae1c387b619a005c007720cc5b0ca9d23555c6a761318c6a0077d2f828c222ae96f24002108d65f9cf2a649c90d4a1878abb89237842992a58c248ae55590203010001a321301f301d0603551d0e041604141140711d9c113f1e4f2be36249d0cbc3bd0b46f1300d06092a864886f70d01010b050003820201007c31ccfe6d3b6ad58c178d06dcde26e624a944f77e0ef19c85f6be2ba7aaeb7e6d575219d35730fbe9725a0fd82a4c22ea44b091bd98ef766038dee02c3816bb537de397ae824815fba7bd343c406353364e606506872a1021046c08243f71bc89d4d713ec06dedc896d2bc7fb30c1a503837ccb6b971a31ba6936202ff45c9626caf2dd7a8132b85a789ec4ddb917873a83ac48da27923c3dd9cdf1d1f72c62477257a77814d7e907302968e44812649060c610ec17408cbe0a4e5faf10122c243fdee58cf6d50956d4844cfb236be8af769261a894944223713222795308840b42f2fd32718145a13737f032ba84e80dfbdd89af836087d37b290c5370b876addb3a666e89ee9c790b27fa80d469e29bba8858bef18b610b5e164e401d78f5d61e2e18dc34da9363f86cf3b30ea09837ff8929d6a8d8ddc4ac8fe136ac9ac44cb42b8b893053cbddeab5f2517ed57e46b66783e668b73f0824ca571e2446f4623cfd91e8d4f8607a359d41cc6f8dc59211850b647b0cdaa2baa46fcc6c9afddcf1f44579e2f72ee907f638ef7d4cb709f95ed5180052f41bb2a87c5e6f6b2855c6f0879c06a0754c9c7ca3b12a48aa85bd1ec33c1e04367c916dfabe3c642ce6859af1f343a0848fbb8aca1ee922e8daefdeb24be5ebbd39d5cb3028e492122f1f28cb6dfb5c7fe11b8d61bb59a9c6c6f9a5d06e50d0d21a79326529e25762" timestamp="1798592823" url="https://fdroid.redisense.com/repo" version="20002">
+		<description>Official releases of RediScan — fast, offline Android document scanner.</description>
+	</repo>
+	<application id="com.redisense.rediscan">
+		<id>com.redisense.rediscan</id>
+		<added>2026-12-30</added>
+		<lastupdated>2026-12-30</lastupdated>
+		<name>RediScan</name>
+		<summary>Fast, offline Android document scanner with GPU edge detection</summary>
+		<desc>RediScan is a fast, offline document scanner for Android with no ads,
+no subscriptions, no watermarks, and no account required.
+
+Features:
+* Real-time on-device GPU document edge detection and perspective correction
+* Four-point and freeform mask cropping
+* Clean Document, Grayscale, Black &amp; White, and Original filters
+* Multi-page PDF export with embedded on-device OCR text layer
+* Built-in signature placement and management
+* Optional sync to your own Google Drive or Nextcloud
+* Optimized for phones and foldables
+* App-owned scoped storage — no All Files Access required
+
+Note: App source code is available under PolyForm Shield 1.0.0.
+Trained on-device ML model weights are proprietary (see NOTICE.md).</desc>
+		<license>PolyForm-Shield-1.0.0</license>
+		<categories>Office,Graphics</categories>
+		<category>Office</category>
+		<web>https://redisense.com</web>
+		<source>https://github.com/RediHub/RediScan</source>
+		<tracker>https://github.com/RediHub/RediScan/issues</tracker>
+		<changelog>https://github.com/RediHub/RediScan/releases</changelog>
+		<author>RediSense</author>
+		<marketversion></marketversion>
+		<marketvercode>240</marketvercode>
+		<package>
+			<version>V5.3-R240</version>
+			<versioncode>240</versioncode>
+			<apkname>RediScan-V5.3-R240.apk</apkname>
+			<hash type="sha256">239ffd3af08a0d88aba7e05953ec36d4dc5e8b6f85341d73d7e2905c9b430615</hash>
+			<size>81763140</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>37</targetSdkVersion>
+			<added>2026-12-30</added>
+			<sig>508c416bf8b9a25bfc2929aaf2461d73</sig>
+			<permissions>ACCESS_NETWORK_STATE,CAMERA,FOREGROUND_SERVICE,FOREGROUND_SERVICE_DATA_SYNC,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,REQUEST_IGNORE_BATTERY_OPTIMIZATIONS,REQUEST_INSTALL_PACKAGES,UPDATE_PACKAGES_WITHOUT_USER_ACTION,VIBRATE,WAKE_LOCK,com.redisense.rediscan.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<nativecode>arm64-v8a</nativecode>
+			<features>android.hardware.camera.any</features>
+		</package>
+	</application>
+</fdroid>
